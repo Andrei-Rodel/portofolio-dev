@@ -1,0 +1,10 @@
+& .contacts a{
+    display: flex;
+    right: 80px;
+    left: 80px;
+    align-items: center;
+    text-align: center;
+    color: rgba(238, 66, 14, 0.911);
+    justify-content: center;
+    border: 5px solid rgb(92, 225, 230);
+}

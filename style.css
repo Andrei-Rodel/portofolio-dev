@@ -1,0 +1,110 @@
+.hero {
+  max-width: auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+color: #fff;
+background: #0f0f0f;
+padding: 4rem 2rem;
+position: relative;
+overflow: hidden;
+}
+
+& .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0.2;
+  z-index: 1;
+  overflow: hidden;
+  gap: 1rem;
+}
+
+& .photo-pic {
+  border-radius: 100px;
+  border: 3px solid #00d8ff;
+  margin-bottom: 1rem;
+  display: flex;
+  overflow: hidden;
+  background: #222;
+  justify-content: center;
+  
+  
+}
+
+.photo-wrapper img {
+width: 120px;
+height: 120px;
+object-fit: cover;
+object-position: center;
+border-radius: 50%;
+border: 3px solid #00d8ff;
+overflow: hidden;
+}
+
+
+.dev-icon {
+position: absolute;
+left: 105vh;
+right: 93vh;
+top: 20vh;
+display: block;
+font-size: 2.50rem;
+color: #228016;
+justify-content: center;
+}
+
+.intro span {
+color: #00d8ff;
+font-weight: 600;
+overflow: hidden;
+}
+
+h1 {
+font-size: 2rem;
+font-weight: 800;
+font-size: 2.5rem;
+font-family: 'Asap', sans-serif;
+margin: 0.5rem 0 1rem;
+overflow: hidden;
+}
+
+.description {
+max-width: 100vh;
+margin: 0 auto 2rem;
+font-size: 0.95rem;
+color: #878EA1;
+font-family: var(--font-subtitle);
+overflow: hidden;
+}
+
+.skills {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+justify-content: center;
+overflow: hidden;
+}
+
+.github, .html, .css, .js, .react, .node {
+  display: inline-flex;
+  gap: 0.5rem;
+  background-color: #252628;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  color: #ddd;
+  border-radius: 100px;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.scroll-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3rem;
+  overflow: hidden;
+}

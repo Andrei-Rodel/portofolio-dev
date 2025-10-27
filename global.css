@@ -1,0 +1,84 @@
+:root {
+    --color-red: #E3646E;
+    --color-purple: #BB72E9;
+    --color-blue: #3996DB;
+    --color-green: #82BC4F;
+    --color-yellow: #EABD5F;
+
+    --gray-100:#E2E4E9;
+    --gray-200: #c0c4ce;
+    --gray-300: #878ea1;
+    --gray-400: #292C34;
+    --gray-500: #16181D;
+    --gray-600: #0D0E11;
+
+    --text: #000000;
+    --highlights: #000000;
+    --background: #fafafa;
+
+
+  --font-title: 'Asap', sans-serif;
+  --font-subtitle: 'Inconsolata', monospace;
+  --font-text: 'Maven Pro', sans-serif;
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tipografia global */
+body {
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.4;
+  background-color: #0d1117;
+  color: #c9d1d9;
+}
+
+/* Títulos */
+.title-lg {
+  font-family: var(--font-title);
+  font-size: 56px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+.title-md {
+  font-family: var(--font-title);
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+.title-sm {
+  font-family: var(--font-title);
+  font-size: 16px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+
+.subtitle {
+  font-family: var(--font-subtitle);
+  font-size: 20px;
+  line-height: 120%;
+  font-weight: 400;
+}
+
+.text-md {
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 400;
+}
+
+.text-sm {
+  font-family: var(--font-text);
+  font-size: 14px;
+  line-height: 140%;
+  font-weight: 400;
+}
+
+}
