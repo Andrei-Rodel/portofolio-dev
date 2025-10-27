@@ -60,7 +60,7 @@ body {
 }
 
 
-.title h1{
+.title-projects h2{
   text-align: center;
   margin-bottom: 2rem;
   gap: 2rem;
@@ -68,7 +68,7 @@ body {
   font-family: var(--font-title);
 }
 
-.title h3{
+.title-projects h3{
   text-align: center;
   margin-bottom: 0.5rem;
   gap: 2rem;
