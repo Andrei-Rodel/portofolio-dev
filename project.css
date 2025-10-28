@@ -15,7 +15,7 @@ body {
   padding: 0 1rem;
 }
 
-/* estilo dos cards */
+
 .card {
   background-color: #1a1a1a;
   border-radius: 1rem;
@@ -23,12 +23,12 @@ body {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.8s ease, box-shadow 0.8s ease;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 10px 20px rgba(223, 214, 214, 0.5);
 }
 
 .card img {
@@ -46,7 +46,7 @@ body {
   color: #ccc;
 }
 
-/* responsivo */
+
 @media (max-width: 900px) {
   .projects {
     grid-template-columns: repeat(2, 1fr);
