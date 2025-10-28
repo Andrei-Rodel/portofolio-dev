@@ -7,27 +7,27 @@
   overflow: hidden;
 }
 
-/* 🔹 Imagem de fundo */
+
 .contacts .background {
   position: absolute;
-  inset: 0; /* ocupa toda a seção */
+  inset: 0; 
   z-index: 0;
-  opacity: 0.8; /* deixa a imagem suave */
+  opacity: 0.8; 
 }
 
 .contacts .background img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* preenche todo o espaço */
+  object-fit: cover; 
 }
 
-/* 🔹 Garante que o conteúdo fique acima do fundo */
+
 .contacts *:not(.background) {
   position: relative;
   z-index: 1;
 }
 
-/* 🔹 Textos */
+
 .contacts h3 {
   color: #a78bfa;
   font-size: 1rem;
@@ -45,7 +45,7 @@
   margin-bottom: 2rem;
 }
 
-/* 🔹 Cards de contato */
+
 .contacts-container {
   display: flex;
   flex-direction: column;
