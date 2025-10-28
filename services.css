@@ -10,13 +10,15 @@ body {
    border: 2px solid var(--gray-300);
 }
 
-.services h5 {
-  color: #ff4f70; 
+.services h3 {
+  color: #00d8ff;
   font-weight: normal;
 }
 
 .services h2 {
   margin-bottom: 2rem;
+  
+
 }
 
 .services-container {
